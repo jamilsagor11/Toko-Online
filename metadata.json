@@ -1,0 +1,6 @@
+{
+  "name": "Toko Online",
+  "description": "Situs web e-commerce dasar dengan katalog produk, keranjang belanja, simulator payment gateway Indonesia (Midtrans/Xendit), dan dashboard admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
